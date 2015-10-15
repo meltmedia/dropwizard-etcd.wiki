@@ -2,8 +2,6 @@
 
 The cluster bundle provides an assignment service, for managing process lifecycle among members of a cluster.  Currently, this feature handles process assignment, very basic balancing, and process lifecycle.
 
-## Usage
-
 ## Definition
 
 Processes are defined by placing JSON documents in a predetermined directory in etcd.  These documents are then watched on each node and modified to track assignments in the cluster.
