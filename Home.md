@@ -2,4 +2,4 @@
 
 - Cluster Bundle
 
-  - [Process Clustering](./Cluster-Bundle#clustering-processes)
+  - [Clustering Processes](./Cluster-Bundle#clustering-processes)
